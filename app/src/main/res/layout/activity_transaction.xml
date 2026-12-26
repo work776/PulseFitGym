@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilMemberId"
+            style="@style/Field"
+            android:hint="@string/member_id">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textCapCharacters"
+                android:maxLength="7" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            style="@style/Label"
+            android:text="@string/plan" />
+
+        <Spinner
+            android:id="@+id/spPlan"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:entries="@array/plans" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilMonths"
+            style="@style/Field"
+            android:layout_marginTop="8dp"
+            android:hint="@string/months">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:maxLength="2" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            style="@style/Label"
+            android:text="@string/extras" />
+
+        <CheckBox
+            android:id="@+id/cbTrainer"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="@string/trainer" />
+
+        <CheckBox
+            android:id="@+id/cbLocker"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="@string/locker" />
+
+        <TextView
+            android:id="@+id/tvTotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
+            android:background="@color/white"
+            android:padding="16dp"
+            android:text="@string/total_hint"
+            android:textColor="@color/text"
+            android:textSize="16sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/btnCalculate"
+                style="@style/RowButton"
+                android:text="@string/calculate" />
+
+            <Button
+                android:id="@+id/btnSave"
+                style="@style/RowButton"
+                android:text="@string/save_payment" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/btnReset"
+                style="@style/RowButtonOutlined"
+                android:text="@string/reset" />
+
+            <Button
+                android:id="@+id/btnClose"
+                style="@style/RowButtonOutlined"
+                android:text="@string/close" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
