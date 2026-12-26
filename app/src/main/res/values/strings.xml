@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PulseFit Gym</string>
+    <string name="title_register">Create account</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_members">Manage members</string>
+    <string name="title_payment">Membership payment</string>
+    <string name="title_report">Report</string>
+
+    <string name="tagline">Membership made simple</string>
+    <string name="full_name">Full name</string>
+    <string name="phone">Phone (8 digits)</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="member_id">Member ID (e.g. GYM0001)</string>
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="plan">Membership plan</string>
+    <string name="start_date">Start date</string>
+    <string name="active">Active membership</string>
+    <string name="months">Number of months (1–24)</string>
+    <string name="extras">Extras</string>
+    <string name="trainer">Personal trainer (OMR 20 a month)</string>
+    <string name="locker">Locker (OMR 3 a month)</string>
+    <string name="total_hint">Press Calculate to see the total</string>
+
+    <string name="login">Log in</string>
+    <string name="register">Register</string>
+    <string name="go_register">New here? Create an account</string>
+    <string name="logout">Log out</string>
+    <string name="find">Find</string>
+    <string name="insert">Insert</string>
+    <string name="edit">Edit</string>
+    <string name="update">Update</string>
+    <string name="delete">Delete</string>
+    <string name="reset">Reset</string>
+    <string name="close">Close</string>
+    <string name="calculate">Calculate</string>
+    <string name="save_payment">Save payment</string>
+    <string name="view_members">Members</string>
+    <string name="view_payments">Payments</string>
+    <string name="no_records">No records to show</string>
+
+    <string-array name="plans">
+        <item>Basic</item>
+        <item>Standard</item>
+        <item>Premium</item>
+    </string-array>
+</resources>
