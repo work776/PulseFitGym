@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvWelcome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/primary"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvRole"
+        style="@style/Label"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnMembers"
+        style="@style/PrimaryButton"
+        android:text="@string/title_members"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/btnPayment"
+        style="@style/PrimaryButton"
+        android:layout_marginTop="8dp"
+        android:text="@string/title_payment" />
+
+    <Button
+        android:id="@+id/btnReport"
+        style="@style/PrimaryButton"
+        android:layout_marginTop="8dp"
+        android:text="@string/title_report" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp">
+
+        <Button
+            android:id="@+id/btnLogout"
+            style="@style/RowButtonOutlined"
+            android:text="@string/logout" />
+
+        <Button
+            android:id="@+id/btnClose"
+            style="@style/RowButtonOutlined"
+            android:text="@string/close" />
+    </LinearLayout>
+</LinearLayout>
